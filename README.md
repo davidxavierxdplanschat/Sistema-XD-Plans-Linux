@@ -40,11 +40,21 @@ O Kubuntu é totalmente editável: temas, configurações e pacotes são arquivo
 Honestidade técnica, porque aqui mora uma confusão comum:
 
 1. **O logo da placa-mãe (ex.: Colorful) é da BIOS/UEFI.** Ele aparece antes de qualquer sistema operacional carregar. **Não muda pelo Linux** — no máximo, algumas placas permitem trocar ou desativar essa imagem dentro das configurações da própria BIOS. Não é algo que este projeto controle.
-2. **O nome que brilha embaixo (hoje "Kubuntu") é o Plymouth**, a tela de boot do Linux. **Isso dá para trocar** — é exatamente a primeira frente deste projeto: apresentar o **Sistema XD** com logo próprio, em estilo Matrix, durante a inicialização.
+2. **A tela de boot do Linux é exibida pelo Plymouth**. Na máquina de referência, o tema XD Plans substitui o kubuntu-logo.
 3. **A tela de login é o SDDM** — fundo, tema e apresentação editáveis.
 4. **O splash do Plasma e a tela de bloqueio** também são editáveis e fazem parte da identidade.
 
 Ou seja: a placa-mãe continua se apresentando como Colorful; quem passa a se apresentar como **Sistema XD Plans Linux** é o sistema operacional, do Plymouth em diante.
+
+## Melhorias de 23/12/2026
+
+Na máquina de referência com Kubuntu 26.10 e Plasma 6.7.5, o sistema reiniciou com o kernel 7.3.0-23-generic. O Plymouth iniciou e o SDDM carregou o tema XD Plans, autenticou e abriu a sessão.
+
+- **[Login sem desfoque e cabeçalho próprio](boot-login/login-kubuntu.md)** — uma cópia do tema Kubuntu mantém o fundo nítido e desloca a marca para a esquerda, deixando o centro livre para o relógio. O guia inclui prévia e reversão por etapa.
+- **[Inicialização com a marca oficial](boot-login/plymouth/README.md)** — o tema usa o módulo `two-step` e a animação local do Plymouth. O instalador verifica a cópia de segurança e o conteúdo do novo initramfs antes da troca. É específico para o kernel indicado.
+- **[Guia de boot e login](boot-login/passo-a-passo.md)** — reúne os procedimentos e a lista de verificação. O splash do Plasma ainda está incompleto.
+
+Os registros confirmam a inicialização e o login. A aparência em cada monitor e a reversão em uso não foram verificadas pelos registros.
 
 ## O que já existe neste repositório
 

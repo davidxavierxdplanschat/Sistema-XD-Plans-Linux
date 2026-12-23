@@ -16,7 +16,7 @@ Leia este arquivo inteiro e o `README.md` antes de qualquer alteração.
 ## Verdades técnicas que não se negociam
 
 - O logo da placa-mãe (Colorful) é da **BIOS/UEFI**: não muda pelo Linux. Nunca prometa trocar isso pelo sistema.
-- O que se troca pelo sistema: **Plymouth** (boot, hoje mostra "Kubuntu"), **SDDM** (login), **splash do Plasma** e **tela de bloqueio** (kscreenlocker).
+- O que se troca pelo sistema: **Plymouth** (boot, tema XD Plans na máquina de referência), **SDDM** (login), **splash do Plasma** e **tela de bloqueio** (kscreenlocker).
 - Plymouth é o passo de maior risco (tela preta, LUKS, initramfs). Só com backup, tema atual anotado e reversão testável.
 
 ## Regras do David
@@ -93,3 +93,9 @@ reporte no formato do AGENTS.md e nunca afirme sucesso sem teste real.
 Comece confirmando o estado atual da minha máquina (versões e temas ativos) antes de propor
 qualquer alteração.
 ```
+
+## Registro e envio à main
+
+Comente em português as decisões e precauções no código de cada atualização. Resuma as melhorias no README.md principal. Para procedimentos detalhados, crie arquivos Markdown na pasta correspondente e inclua links relativos no README.md principal.
+
+Documente cada etapa neste repositório, incluindo tentativas, resultados e pendências. Só envie as alterações à branch `main` depois do teste real da etapa e da aprovação explícita do David. Mantenha backups e dados pessoais fora do Git.
