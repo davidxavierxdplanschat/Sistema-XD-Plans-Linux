@@ -1,0 +1,13 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [{ "Name": "David Xavier - XD Plans" }],
+        "Category": "Plasma Look and Feel",
+        "Description": "Splash XD Plans escuro com vermelho",
+        "Id": "splash-xd-plans",
+        "License": "MIT",
+        "Name": "XD Plans Splash",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "5.0"
+}

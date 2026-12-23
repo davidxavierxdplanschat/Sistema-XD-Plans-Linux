@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=XD Plans
+Description=Tema de boot XD Plans (escuro, vermelho)
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/xd-plans
+ScriptFile=/usr/share/plymouth/themes/xd-plans/xd-plans.script

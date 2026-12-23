@@ -1,0 +1,19 @@
+# Segredos nunca entram no repositório
+.env
+*.key
+*.pem
+id_rsa*
+*secret*
+*token*
+credentials*
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+*~
+.vscode/
+.idea/
+
+# Backups locais
+*.tar.gz
+backup-*/
